@@ -1,8 +1,8 @@
 Needed:
 - Website
-- Better handling of svg transforms - particularly with on the input parsing.
+- Better handling of svg transforms - particularly on the input parsing.
 - Inkscape tools for decorating the svg file.
-- Unit tests? maybe a bit overkill
+- Unit tests
 - Roundtrip with axis spines and scale-bars.
 - TextBoxes?
 
